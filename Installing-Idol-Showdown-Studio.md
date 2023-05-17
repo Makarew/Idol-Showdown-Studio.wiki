@@ -1,0 +1,5 @@
+# Install Unity
+Idol Showdown Studio is a specialized Unity project, so you'll need Unity installed to use it. It's recommended that you first download [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe). Once installed, you'll download [Unity 2020.1.6f1](https://unity.com/releases/editor/archive) from the Unity archive using Unity Hub.
+
+# Loading Idol Showdown Studio
+Once Unity is installed, you'll need the latest version of [Idol Showdown Studio](https://github.com/Makarew/Idol-Showdown-Studio/releases/latest). Extract the contents of the .zip file anywhere you want. In Unity Hub, press "Open" in the top right, navigate to the folder you extracted from the .zip file, and press "Open Folder". Idol Showdown Studio should now appear in Unity Hub. Press it, and Idol Showdown Studio will open.
